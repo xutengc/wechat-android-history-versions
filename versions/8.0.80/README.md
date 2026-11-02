@@ -6,13 +6,14 @@ Official download links for WeChat for Android **8.0.80**. All links point to Te
 
 - **Version**: 8.0.80
 - **Release date**: 2026-10-28
-- **Packages**: 1
+- **Packages**: 2
 - **Platform**: Android
 
 ## Downloads
 
 | Package | Release date | Download |
 |  :----  | :----  | :----  |
+| `weixin8080android3220_0x28005032_arm64.apk` | 2026-10-28 | [Download](https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk) |
 | `weixin8080android3220_0x28005030_arm64.apk` | 2026-10-28 | [Download](https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005030_arm64.apk) |
 
 ## Other versions
