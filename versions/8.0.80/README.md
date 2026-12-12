@@ -18,7 +18,7 @@ Official download links for WeChat for Android **8.0.80**. All links point to Te
 
 ## Other versions
 
-- Newer: none — this is the latest release
+- Newer: [WeChat 8.0.81 for Android](../8.0.81/)
 - Older: [WeChat 8.0.79 for Android](../8.0.79/)
 - [← Back to all versions](../../README.md)
 
