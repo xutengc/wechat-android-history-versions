@@ -18,6 +18,7 @@ Every release has its own directory under [`versions/`](versions/), named after 
 
 | Version | Release date | Download |
 |  :----  | :----  | :----  |
+| [WeChat 8.0.81 for Android](versions/8.0.81/)  | (2026-12-11) | [https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64_1.apk](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64_1.apk) |
 | [WeChat 8.0.81 for Android](versions/8.0.81/)  | (2026-12-11) | [https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk) |
 | [WeChat 8.0.80 for Android](versions/8.0.80/)  | (2026-10-28) | [https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk](https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk) |
 | [WeChat 8.0.80 for Android](versions/8.0.80/)  | (2026-10-28) | [https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005030_arm64.apk](https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005030_arm64.apk) |

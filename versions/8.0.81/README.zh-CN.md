@@ -6,13 +6,14 @@
 
 - **软件版本**: 8.0.81
 - **发布日期**: 2026-12-11
-- **安装包数量**: 1
+- **安装包数量**: 2
 - **适用平台**: Android
 
 ## 下载地址
 
 | 安装包文件名 | 发布日期 | 下载地址 |
 |  :----  | :----  | :----  |
+| `weixin8081android3240_0x28005131_arm64_1.apk` | 2026-12-11 | [下载](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64_1.apk) |
 | `weixin8081android3240_0x28005130_arm64.apk` | 2026-12-11 | [下载](https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk) |
 
 ## 其他版本
